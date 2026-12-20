@@ -1,0 +1,52 @@
+{
+  "manifest_version": 3,
+  "name": "I Will Read",
+  "short_name": "I Will Read",
+  "version": "0.1.0",
+  "description": "收纳、整理并重放浏览器页签：右键收纳当前窗口页签，侧边栏搜索、标签筛选、备注与拖拽排序，一键重放筛选结果。",
+  "minimum_chrome_version": "150",
+  "icons": {
+    "16": "icon/16.png",
+    "32": "icon/32.png",
+    "48": "icon/48.png",
+    "128": "icon/128.png"
+  },
+  "action": {
+    "default_title": "打开 I Will Read",
+    "default_icon": {
+      "16": "icon/16.png",
+      "32": "icon/32.png"
+    }
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "background": {
+    "service_worker": "assets/background.js",
+    "type": "module"
+  },
+  "commands": {
+    "save-current-tab": {
+      "suggested_key": {
+        "default": "Alt+Shift+S",
+        "mac": "Alt+Shift+S"
+      },
+      "description": "收藏当前页（不关闭）"
+    },
+    "collect-all-tabs": {
+      "suggested_key": {
+        "default": "Alt+Shift+Q",
+        "mac": "Alt+Shift+Q"
+      },
+      "description": "收纳本窗口全部页签"
+    }
+  },
+  "permissions": [
+    "sidePanel",
+    "contextMenus",
+    "tabs",
+    "storage",
+    "unlimitedStorage",
+    "favicon"
+  ]
+}

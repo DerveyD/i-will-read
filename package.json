@@ -1,0 +1,35 @@
+{
+  "name": "i-will-read",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "i-will-read I Will Read — 浏览器页签收纳、整理与一键重放扩展",
+  "scripts": {
+    "dev": "vite build --watch --mode development",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "check": "npm run typecheck && npm run test && npm run build",
+    "test:e2e": "node tests/e2e/extension-flow.cjs && node tests/e2e/features-batch.cjs && node tests/e2e/replay-cancel.cjs",
+    "check:all": "npm run check && npm run test:e2e"
+  },
+  "dependencies": {
+    "fractional-indexing": "^3.2.0",
+    "idb": "^8.0.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.3.10",
+    "@types/node": "^22.20.8",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "fake-indexeddb": "^6.0.0",
+    "playwright": "^1.66.1",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7",
+    "vitest": "^3.2.7"
+  }
+}
